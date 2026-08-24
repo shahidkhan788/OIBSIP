@@ -86,4 +86,4 @@ A significant share of revenue has `Unknown` payment method (~28%) or `Unknown` 
 
 ## Report
 
-Full methodology and audit trail: [`Cafe_Sales_Data_Cleaning_Report.pdf`](.https://github.com/shahidkhan788/OIBSIP/blob/ae868fcf74a8322b9bf06998348cb460d90bd673/DataAnalytics-L1-CleaningData/report/Cafe_Sales_Data_Cleaning_Report.pdf)
+Full methodology and audit trail: [`Cafe_Sales_Data_Cleaning_Report.pdf`](/.https://github.com/shahidkhan788/OIBSIP/blob/ae868fcf74a8322b9bf06998348cb460d90bd673/DataAnalytics-L1-CleaningData/report/Cafe_Sales_Data_Cleaning_Report.pdf)
