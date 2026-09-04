@@ -88,4 +88,4 @@ Full analysis and visualizations: [`Retail_Sales_EDA_Report.pdf`](./report/Retai
 
 ---
 
-*Task 1 of the Data Analytics Internship at [Oasis Infobyte](https://oasisinfobyte.com) (OIBSIP).*
+*Task 2 of the Data Analytics Internship at [Oasis Infobyte](https://oasisinfobyte.com) (OIBSIP).*
