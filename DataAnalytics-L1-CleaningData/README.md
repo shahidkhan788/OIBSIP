@@ -1,6 +1,6 @@
 # Cafe Sales Data Cleaning
 
-Data quality assessment and cleaning pipeline for `dirty_cafe_sales.csv`, a raw point-of-sale export with placeholder nulls, mixed data types, and missing categorical fields. Built with Python (pandas, numpy).
+Data quality assessment for `dirty_cafe_sales.csv`, a raw point-of-sale export with placeholder nulls, mixed data types, and missing categorical fields. Built with Python (pandas, numpy).
 
 ## Overview
 
